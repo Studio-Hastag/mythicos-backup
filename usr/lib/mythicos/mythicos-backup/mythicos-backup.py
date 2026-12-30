@@ -82,7 +82,7 @@ class Window(Adw.ApplicationWindow):
         self.nav.push(page)
         return page
 
-    def status(self, title, description, icon="emblem-ok-symbolic", child=None):
+    def status(self, title, description, icon="object-select-symbolic", child=None):
         status = Adw.StatusPage(title=title, description=GLib.markup_escape_text(description),
                                 icon_name=icon, child=child)
         view = Adw.ToolbarView(content=status)
