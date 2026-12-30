@@ -1,0 +1,264 @@
+# Russian translations for PACKAGE package.
+# Copyright (C) 2026 THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# Automatically generated, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-30 16:14+0000\n"
+"PO-Revision-Date: 2026-12-30 16:11+0000\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: none\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
+"n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+#: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:34
+msgid "Backups"
+msgstr "Резервные копии"
+
+#: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:56
+#: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:90
+#: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:113
+#: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:500
+#: usr/share/applications/com.mythicos.backup.desktop.in:3
+msgid "Backup Tool"
+msgstr "Резервное копирование"
+
+#: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:72
+msgid "About"
+msgstr "О приложении"
+
+#: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:73
+msgid "Quit"
+msgstr "Закрыть"
+
+#: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:91
+msgid "Back to start"
+msgstr ""
+
+#: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:102
+msgid "Personal data"
+msgstr "Персональные данные"
+
+#: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:102
+#: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:207
+msgid "Back up your files"
+msgstr ""
+
+#: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:103
+#: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:323
+msgid "Restore your files"
+msgstr ""
+
+#: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:104
+#: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:412
+msgid "Software selection"
+msgstr "Список программ"
+
+#: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:104
+#: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:397
+msgid "Back up your applications"
+msgstr ""
+
+#: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:105
+#: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:415
+#: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:445
+msgid "Restore your applications"
+msgstr ""
+
+#: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:135
+msgid "None"
+msgstr ""
+
+#: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:142
+msgid "Choose…"
+msgstr ""
+
+#: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:149
+msgid "Destination"
+msgstr ""
+
+#: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:154
+msgid "Excluded files and folders"
+msgstr ""
+
+#: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:160
+#, python-format
+msgid "%s is not located in your home directory."
+msgstr "%s не находится в вашем домашнем каталоге."
+
+#: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:172
+msgid "Add files"
+msgstr ""
+
+#: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:173
+msgid "Add folders"
+msgstr ""
+
+#: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:180
+msgid "Hidden files and folders to include"
+msgstr ""
+
+#: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:194
+msgid "Select all"
+msgstr "Выделить все"
+
+#: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:200
+msgid "You do not have the permission to write in the selected directory."
+msgstr "У вас отсутствуют разрешения для записи в выбранный каталог."
+
+#: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:205
+msgid "Backing up:"
+msgstr "Создается резервная копия:"
+
+#: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:207
+msgid "Back up"
+msgstr ""
+
+#: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:213
+msgid "Calculating..."
+msgstr "Вычисление..."
+
+#: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:217
+msgid "Cancel"
+msgstr ""
+
+#: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:247
+msgid "The following errors occurred:"
+msgstr "Возникли следующие ошибки:"
+
+#: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:249
+msgid "The operation was aborted."
+msgstr ""
+
+#: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:251
+#: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:407
+#: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:447
+#: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:458
+msgid "Done"
+msgstr ""
+
+#: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:271
+#, python-format
+msgid "Skipping %s because named pipes are not supported."
+msgstr "Пропущено %s, т.к. именованные каналы не поддерживаются."
+
+#: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:303
+#, python-format
+msgid ""
+"Warning: Some files were not saved. Only %(archived)d files were backed up "
+"out of %(total)d."
+msgstr ""
+"Внимание: Некоторые файлы не были сохранены. Было сохранено только "
+"%(archived)d файлов из %(total)d."
+
+#: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:305
+#, python-format
+msgid "Your files were successfully saved in %s."
+msgstr "Ваши файлы были успешно сохранены в %s."
+
+#: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:311
+msgid "Backup file"
+msgstr ""
+
+#: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:312
+msgid "Overwrite existing files"
+msgstr "Заменить существующие файлы"
+
+#: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:319
+msgid "Please choose a backup file."
+msgstr "Выберите файл резервной копии."
+
+#: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:321
+msgid "Restoring:"
+msgstr "Восстановление:"
+
+#: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:323
+msgid "Restore"
+msgstr "Восстановить"
+
+#: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:329
+msgid ""
+"This backup file is either too old or it was created with a different tool. "
+"Please extract it manually."
+msgstr ""
+"Этот файл резервной копии слишком старый или был создан с помощью другого "
+"инструмента. Извлеките его вручную."
+
+#: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:348
+msgid "Your files were successfully restored."
+msgstr "Ваши файлы были успешно восстановлены."
+
+#: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:373
+msgid "Please select at least one application."
+msgstr ""
+
+#: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:375
+msgid "Select or deselect all"
+msgstr ""
+
+#: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:395
+msgid "No applications installed from MythicStore were found."
+msgstr ""
+
+#: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:397
+msgid "Save selection"
+msgstr ""
+
+#: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:407
+#, python-format
+msgid "Your software selection was saved in %s"
+msgstr "Ваш список программ был сохранен в %s"
+
+#: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:416
+msgid "Continue"
+msgstr ""
+
+#: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:423
+msgid "The selected file is not a valid software selection."
+msgstr "Выбранный файл не является корректным файлом списка программ."
+
+#: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:426
+msgid "An error occurred while reading the file."
+msgstr "Произошла ошибка при чтении файла."
+
+#: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:443
+#, python-format
+msgid "Could not locate these packages: %s"
+msgstr ""
+
+#: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:445
+msgid "Install"
+msgstr ""
+
+#: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:447
+msgid "No packages need to be installed."
+msgstr "Установка пакетов не требуется."
+
+#: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:451
+msgid "Installing…"
+msgstr ""
+
+#: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:458
+msgid "The applications were installed."
+msgstr ""
+
+#: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:460
+#: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:464
+msgid "The installation failed."
+msgstr ""
+
+#: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:475
+msgid "An operation is in progress."
+msgstr ""
+
+#: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:502
+#: usr/share/applications/com.mythicos.backup.desktop.in:4
+msgid "Backup apps and files"
+msgstr "Резервное копирование приложений и файлов"

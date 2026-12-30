@@ -1,0 +1,262 @@
+# Hindi translations for PACKAGE package.
+# Copyright (C) 2026 THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# Automatically generated, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-30 16:14+0000\n"
+"PO-Revision-Date: 2026-12-30 16:11+0000\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: none\n"
+"Language: hi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:34
+msgid "Backups"
+msgstr "बैकअप"
+
+#: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:56
+#: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:90
+#: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:113
+#: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:500
+#: usr/share/applications/com.mythicos.backup.desktop.in:3
+msgid "Backup Tool"
+msgstr "बैकअप साधन"
+
+#: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:72
+msgid "About"
+msgstr "बारे में"
+
+#: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:73
+msgid "Quit"
+msgstr "छोड़ें"
+
+#: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:91
+msgid "Back to start"
+msgstr ""
+
+#: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:102
+msgid "Personal data"
+msgstr "व्यक्तिगत डेटा"
+
+#: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:102
+#: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:207
+msgid "Back up your files"
+msgstr ""
+
+#: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:103
+#: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:323
+msgid "Restore your files"
+msgstr ""
+
+#: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:104
+#: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:412
+msgid "Software selection"
+msgstr "सॉफ्टवेयर चयन"
+
+#: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:104
+#: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:397
+msgid "Back up your applications"
+msgstr ""
+
+#: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:105
+#: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:415
+#: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:445
+msgid "Restore your applications"
+msgstr ""
+
+#: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:135
+msgid "None"
+msgstr ""
+
+#: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:142
+msgid "Choose…"
+msgstr ""
+
+#: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:149
+msgid "Destination"
+msgstr ""
+
+#: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:154
+msgid "Excluded files and folders"
+msgstr ""
+
+#: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:160
+#, python-format
+msgid "%s is not located in your home directory."
+msgstr "होम फोल्डर में %s नहीं है।"
+
+#: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:172
+msgid "Add files"
+msgstr ""
+
+#: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:173
+msgid "Add folders"
+msgstr ""
+
+#: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:180
+msgid "Hidden files and folders to include"
+msgstr ""
+
+#: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:194
+msgid "Select all"
+msgstr "सभी चयनित करें"
+
+#: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:200
+msgid "You do not have the permission to write in the selected directory."
+msgstr "आपको चयनित फोल्डर में राइट करने की अनुमति नहीं है ।"
+
+#: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:205
+msgid "Backing up:"
+msgstr "बैकअप हो रहा है:"
+
+#: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:207
+msgid "Back up"
+msgstr ""
+
+#: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:213
+msgid "Calculating..."
+msgstr "गणना की जा रही है..."
+
+#: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:217
+msgid "Cancel"
+msgstr ""
+
+#: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:247
+msgid "The following errors occurred:"
+msgstr "निम्नलिखित त्रुटियाँ हुई:"
+
+#: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:249
+msgid "The operation was aborted."
+msgstr ""
+
+#: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:251
+#: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:407
+#: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:447
+#: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:458
+msgid "Done"
+msgstr ""
+
+#: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:271
+#, python-format
+msgid "Skipping %s because named pipes are not supported."
+msgstr "%s को छोड़ा जा रहा है क्योंकि नामित पाइप समर्थित नहीं हैं।"
+
+#: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:303
+#, python-format
+msgid ""
+"Warning: Some files were not saved. Only %(archived)d files were backed up "
+"out of %(total)d."
+msgstr ""
+"चेतावनी: कुछ फ़ाइलें संचित नहीं हो सकी। %(total)d में से केवल %(archived)d फ़ाइलों का ही "
+"बैकअप हुआ।"
+
+#: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:305
+#, python-format
+msgid "Your files were successfully saved in %s."
+msgstr "आपकी फ़ाइलें %s में सफलतापूर्वक संचित कर दी गईं ।"
+
+#: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:311
+msgid "Backup file"
+msgstr ""
+
+#: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:312
+msgid "Overwrite existing files"
+msgstr "मौजूदा फ़ाइलें अधिलेखित करे"
+
+#: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:319
+msgid "Please choose a backup file."
+msgstr "बैकअप फ़ाइल चुनें।"
+
+#: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:321
+msgid "Restoring:"
+msgstr "पुनःस्थापन हो रहा है:"
+
+#: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:323
+msgid "Restore"
+msgstr "पूर्व अवस्था में पहुँचाओ"
+
+#: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:329
+msgid ""
+"This backup file is either too old or it was created with a different tool. "
+"Please extract it manually."
+msgstr ""
+"यह बैकअप फ़ाइल या तो बहुत पुरानी है या फिर यह किसी अलग साधन से बनाई गयी थी। कृपया "
+"इसे मैनुअल रूप से निकालें।"
+
+#: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:348
+msgid "Your files were successfully restored."
+msgstr "आपकी फ़ाइलें सफलतापूर्वक पुन:स्थापित हो गईं ।"
+
+#: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:373
+msgid "Please select at least one application."
+msgstr ""
+
+#: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:375
+msgid "Select or deselect all"
+msgstr ""
+
+#: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:395
+msgid "No applications installed from MythicStore were found."
+msgstr ""
+
+#: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:397
+msgid "Save selection"
+msgstr ""
+
+#: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:407
+#, python-format
+msgid "Your software selection was saved in %s"
+msgstr "आपका सॉफ़्टवेयर चयन %s में संचित किया गया था।"
+
+#: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:416
+msgid "Continue"
+msgstr ""
+
+#: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:423
+msgid "The selected file is not a valid software selection."
+msgstr "चयनित फ़ाइल एक मान्य सॉफ़्टवेयर चयन नहीं है ।"
+
+#: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:426
+msgid "An error occurred while reading the file."
+msgstr "फ़ाइल को रीड करते समय त्रुटि हो गयी।"
+
+#: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:443
+#, python-format
+msgid "Could not locate these packages: %s"
+msgstr ""
+
+#: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:445
+msgid "Install"
+msgstr ""
+
+#: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:447
+msgid "No packages need to be installed."
+msgstr "कोई पैकेज इंस्टॉल करने की आवश्यकता नहीं है ।"
+
+#: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:451
+msgid "Installing…"
+msgstr ""
+
+#: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:458
+msgid "The applications were installed."
+msgstr ""
+
+#: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:460
+#: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:464
+msgid "The installation failed."
+msgstr ""
+
+#: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:475
+msgid "An operation is in progress."
+msgstr ""
+
+#: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:502
+#: usr/share/applications/com.mythicos.backup.desktop.in:4
+msgid "Backup apps and files"
+msgstr "बैकअप ऐप्स और फ़ाइलें"

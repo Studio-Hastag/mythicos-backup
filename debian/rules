@@ -1,0 +1,23 @@
+#!/usr/bin/make -f
+P = mythicos-backup
+R = debian/$(P)
+
+%:
+	dh $@
+
+override_dh_install:
+	dh_install
+	mkdir -p debian/linguas
+	for po in po/*.po; do \
+		lang=$$(basename $$po .po); lang=$${lang#$(P)-}; \
+		cp $$po debian/linguas/$$lang.po; \
+		mkdir -p $(R)/usr/share/locale/$$lang/LC_MESSAGES; \
+		msgfmt -o $(R)/usr/share/locale/$$lang/LC_MESSAGES/$(P).mo $$po; \
+	done
+	msgfmt --desktop --template=usr/share/applications/com.mythicos.backup.desktop.in \
+		-d debian/linguas -o $(R)/usr/share/applications/com.mythicos.backup.desktop
+	rm $(R)/usr/share/applications/com.mythicos.backup.desktop.in
+	sed -i "s/__DEB_VERSION__/$(DEB_VERSION)/" $(R)/usr/lib/mythicos/$(P)/$(P).py
+	rm -rf debian/linguas
+
+include /usr/share/dpkg/pkg-info.mk

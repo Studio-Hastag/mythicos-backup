@@ -1,0 +1,8 @@
+[Desktop Entry]
+Name=Backup Tool
+Comment=Backup apps and files
+Exec=mythicos-backup
+Icon=mythicos-backup
+Terminal=false
+Type=Application
+Categories=System;Settings;

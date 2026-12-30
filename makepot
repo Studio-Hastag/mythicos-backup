@@ -1,0 +1,13 @@
+#!/bin/bash
+# .pot at the root, .po files in po/
+set -e
+cd "$(dirname "$0")"
+P=mythicos-backup
+xgettext --from-code=UTF-8 --language=Python --keyword=_ --package-name=$P -o $P.pot usr/lib/mythicos/$P/$P.py
+xgettext -j --from-code=UTF-8 --language=Desktop -o $P.pot usr/share/applications/com.mythicos.backup.desktop.in
+mkdir -p po
+for lang in fr es de it pt pt_BR ru zh_CN zh_TW ja ko ar hi bn tr pl nl id vi uk; do
+    po=po/$P-$lang.po
+    [ -f "$po" ] || msginit --no-translator --locale=$lang.UTF-8 -i $P.pot -o "$po"
+    msgmerge -q --update --backup=none "$po" $P.pot
+done
