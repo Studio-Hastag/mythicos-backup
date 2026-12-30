@@ -1,16 +1,16 @@
-# French translations for PACKAGE package.
+# French translations for mythicos-backup package.
 # Copyright (C) 2026 THE PACKAGE'S COPYRIGHT HOLDER
-# This file is distributed under the same license as the PACKAGE package.
+# This file is distributed under the same license as the mythicos-backup package.
 # Automatically generated, 2026.
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: PACKAGE VERSION\n"
+"Project-Id-Version: mythicos-backup\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-30 16:14+0000\n"
 "PO-Revision-Date: 2026-12-30 16:11+0000\n"
 "Last-Translator: Automatically generated\n"
-"Language-Team: none\n"
+"Language-Team: French\n"
 "Language: fr\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -39,7 +39,7 @@ msgstr "Quitter"
 
 #: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:91
 msgid "Back to start"
-msgstr ""
+msgstr "Retour au début"
 
 #: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:102
 msgid "Personal data"
@@ -48,12 +48,12 @@ msgstr "Données personnelles"
 #: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:102
 #: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:207
 msgid "Back up your files"
-msgstr ""
+msgstr "Sauvegarder vos fichiers"
 
 #: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:103
 #: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:323
 msgid "Restore your files"
-msgstr ""
+msgstr "Restaurer vos fichiers"
 
 #: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:104
 #: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:412
@@ -63,29 +63,29 @@ msgstr "Sélection de logiciels"
 #: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:104
 #: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:397
 msgid "Back up your applications"
-msgstr ""
+msgstr "Sauvegarder vos applications"
 
 #: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:105
 #: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:415
 #: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:445
 msgid "Restore your applications"
-msgstr ""
+msgstr "Restaurer vos applications"
 
 #: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:135
 msgid "None"
-msgstr ""
+msgstr "Aucun"
 
 #: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:142
 msgid "Choose…"
-msgstr ""
+msgstr "Choisir…"
 
 #: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:149
 msgid "Destination"
-msgstr ""
+msgstr "Destination"
 
 #: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:154
 msgid "Excluded files and folders"
-msgstr ""
+msgstr "Fichiers et dossiers exclus"
 
 #: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:160
 #, python-format
@@ -94,15 +94,15 @@ msgstr "%s ne se trouve pas dans votre dossier personnel."
 
 #: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:172
 msgid "Add files"
-msgstr ""
+msgstr "Ajouter des fichiers"
 
 #: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:173
 msgid "Add folders"
-msgstr ""
+msgstr "Ajouter des dossiers"
 
 #: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:180
 msgid "Hidden files and folders to include"
-msgstr ""
+msgstr "Fichiers et dossiers cachés à inclure"
 
 #: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:194
 msgid "Select all"
@@ -118,7 +118,7 @@ msgstr "Sauvegarde :"
 
 #: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:207
 msgid "Back up"
-msgstr ""
+msgstr "Sauvegarder"
 
 #: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:213
 msgid "Calculating..."
@@ -126,7 +126,7 @@ msgstr "Calcul…"
 
 #: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:217
 msgid "Cancel"
-msgstr ""
+msgstr "Annuler"
 
 #: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:247
 msgid "The following errors occurred:"
@@ -134,14 +134,14 @@ msgstr "Les erreurs suivantes sont survenues :"
 
 #: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:249
 msgid "The operation was aborted."
-msgstr ""
+msgstr "L’opération a été annulée."
 
 #: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:251
 #: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:407
 #: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:447
 #: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:458
 msgid "Done"
-msgstr ""
+msgstr "Terminé"
 
 #: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:271
 #, python-format
@@ -164,7 +164,7 @@ msgstr "Vos fichiers ont été sauvegardés dans %s."
 
 #: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:311
 msgid "Backup file"
-msgstr ""
+msgstr "Fichier de sauvegarde"
 
 #: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:312
 msgid "Overwrite existing files"
@@ -196,19 +196,19 @@ msgstr "Vos fichiers ont été restaurés."
 
 #: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:373
 msgid "Please select at least one application."
-msgstr ""
+msgstr "Veuillez sélectionner au moins une application."
 
 #: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:375
 msgid "Select or deselect all"
-msgstr ""
+msgstr "Tout sélectionner ou désélectionner"
 
 #: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:395
 msgid "No applications installed from MythicStore were found."
-msgstr ""
+msgstr "Aucune application installée depuis MythicStore n’a été trouvée."
 
 #: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:397
 msgid "Save selection"
-msgstr ""
+msgstr "Enregistrer la sélection"
 
 #: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:407
 #, python-format
@@ -217,11 +217,11 @@ msgstr "Votre sélection de logiciels a été enregistrée dans %s."
 
 #: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:416
 msgid "Continue"
-msgstr ""
+msgstr "Continuer"
 
 #: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:423
 msgid "The selected file is not a valid software selection."
-msgstr "Le fichier selectionné n’est pas une sélection de logiciels valide."
+msgstr "Le fichier sélectionné n’est pas une sélection de logiciels valide."
 
 #: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:426
 msgid "An error occurred while reading the file."
@@ -230,11 +230,11 @@ msgstr "Une erreur de lecture du fichier est survenue."
 #: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:443
 #, python-format
 msgid "Could not locate these packages: %s"
-msgstr ""
+msgstr "Impossible de localiser ces paquets : %s"
 
 #: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:445
 msgid "Install"
-msgstr ""
+msgstr "Installer"
 
 #: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:447
 msgid "No packages need to be installed."
@@ -242,20 +242,20 @@ msgstr "Aucun paquet n’a besoin d’être installé."
 
 #: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:451
 msgid "Installing…"
-msgstr ""
+msgstr "Installation…"
 
 #: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:458
 msgid "The applications were installed."
-msgstr ""
+msgstr "Les applications ont été installées."
 
 #: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:460
 #: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:464
 msgid "The installation failed."
-msgstr ""
+msgstr "L’installation a échoué."
 
 #: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:475
 msgid "An operation is in progress."
-msgstr ""
+msgstr "Une opération est en cours."
 
 #: usr/lib/mythicos/mythicos-backup/mythicos-backup.py:502
 #: usr/share/applications/com.mythicos.backup.desktop.in:4
